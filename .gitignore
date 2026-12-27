@@ -1,0 +1,13 @@
+# 构建产物
+build/
+# IDE
+.idea/
+.vscode/
+# CubeMX JVM 崩溃日志
+hs_err_pid*.log
+# 编译中间物
+*.o
+*.d
+*.elf
+*.map
+*.su
